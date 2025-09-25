@@ -6,9 +6,9 @@ app.use(function (req, res, next) {
     console.log("middle ware runing there can be multiple middle ware");
     next()
 })
-
+app.set('view engine', 'ejs');
 app.get('/', (req, res) => {
-  res.send('Hello World!')
+  res.render('index',{Axom:"saad"})
 })
 
 
